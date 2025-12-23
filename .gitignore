@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+resume.txt
+tailored_resume.txt
+job.txt
+*.pdf
